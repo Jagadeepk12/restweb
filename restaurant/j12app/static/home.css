@@ -1,0 +1,74 @@
+.img1
+{
+    background-image: url('bg1.avif');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-attachment: fixed;
+}
+.id1 
+{
+    background:linear-gradient(60deg,gold,white,gold);
+    padding: 5px;
+    width: 50%;
+    border: solid 3px black;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    margin: auto;
+}
+
+.head 
+{
+    color: yellow;
+    font-weight: bold;
+    font-size: 100px;
+    width: 50%;
+    padding: 5px;
+    font-style: italic;
+    align-items: center;
+}
+.quote 
+{
+    font-style: normal;
+    font-size: 30px;
+    color: yellow;
+}
+
+.info 
+{
+    font-size: 25px;
+    font-weight: bold;
+    color: yellow;
+}
+
+.images 
+{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+}
+
+img 
+{
+    width: 330px;
+    height:280px;
+    border-radius: 10px;
+    border: 2px solid;
+}
+.content{
+    text-align: center;
+    padding:5px;
+    margin:auto;
+}
+.footer {
+    position: fixed;      
+    bottom: 0;          
+    left: 0;
+    width: 100%;          
+    text-align: center;
+    padding: 3px;
+    font-size: 12px;
+    background-color: yellow;
+    border-top: 2px solid black;
+}
